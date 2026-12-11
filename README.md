@@ -29,6 +29,10 @@ This repository serves as a high-quality collection of AI resources. For the com
 ### ✍️ Content & Writing
 * **[Jasper](https://www.jasper.ai)** - An AI writing assistant built specifically for enterprise marketing and brand voice consistency.
 * **[Perplexity AI](https://www.perplexity.ai)** - An AI-powered answer engine that provides accurate, cited answers to complex questions.
+* **[MangaTranslate](https://www.mangatranslate.com/ai-manga-translator/)** - AI manga translation with text recognition, batch translation and page editing.
+
+### Productivity
+* **[Novastart](https://novastart.com/)** - Infinite canvas workspace combining desktop apps, team collaboration and AI agents.
 
 ---
 
