@@ -32,6 +32,7 @@ This repository serves as a high-quality collection of AI resources. For the com
 * **[MangaTranslate](https://www.mangatranslate.com/ai-manga-translator/)** - AI manga translation with text recognition, batch translation and page editing.
 
 ### Productivity
+* **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** - Evidence-based 15-language health reference directory with 5 installable Agent Skills (`SKILL.md`), zero-auth Remote MCP server (`https://healthvietnam.com/mcp`), and 16 core (41 total) browser-private clinical calculators.
 * **[Novastart](https://novastart.com/)** - Infinite canvas workspace combining desktop apps, team collaboration and AI agents.
 
 ---
