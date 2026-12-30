@@ -26,6 +26,7 @@ This repository serves as a high-quality collection of AI resources. For the com
 * **[ImagineClip](https://imagineclip.com)** - AI video generator for fun clips, avatar videos, stylized scenes, and shareable social content from prompts, images, and effects.
 * **[HappyWan](https://happywan.best/)** - Browser studio for Alibaba's HappyWan AI video model: generate 2–45s 1080p videos with synchronized sound and up to 70 multimodal references.
 * **[Sora (OpenAI)](https://openai.com/sora)** - *Coming Soon/Beta* - Text-to-video model capable of generating complex scenes with multiple characters.
+* **[LobbyClip](https://www.lobbyclip.com/)** - Turns two photos into short AI duo videos, with a photo-layout preview before one-time video purchases.
 
 ### ✍️ Content & Writing
 * **[Jasper](https://www.jasper.ai)** - An AI writing assistant built specifically for enterprise marketing and brand voice consistency.
