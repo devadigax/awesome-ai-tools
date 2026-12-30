@@ -24,6 +24,7 @@ This repository serves as a high-quality collection of AI resources. For the com
 * **[Midjourney](https://www.midjourney.com)** - Widely considered the highest quality AI image generator for artistic and photorealistic visuals.
 * **[Runway](https://runwayml.com)** - A suite of creative tools for video editing and generation (Gen-3 Alpha).
 * **[ImagineClip](https://imagineclip.com)** - AI video generator for fun clips, avatar videos, stylized scenes, and shareable social content from prompts, images, and effects.
+* **[HappyWan](https://happywan.best/)** - Browser studio for Alibaba's HappyWan AI video model: generate 2–45s 1080p videos with synchronized sound and up to 70 multimodal references.
 * **[Sora (OpenAI)](https://openai.com/sora)** - *Coming Soon/Beta* - Text-to-video model capable of generating complex scenes with multiple characters.
 
 ### ✍️ Content & Writing
@@ -39,16 +40,14 @@ This repository serves as a high-quality collection of AI resources. For the com
 
 ## 📂 Categories
 
-- [Text & Writing](#text--writing)
-- [Image Generation](#image-generation)
-- [Video Production](#video-production)
-- [Audio & Speech](#audio--speech)
-- [Coding Assistants](#coding-assistants)
+- [Coding & Development](#-coding--development)
+- [Image & Video Generation](#-image--video-generation)
+- [Content & Writing](#-content--writing)
 - [Productivity](#productivity)
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
+Contributions are welcome! Follow the steps below to submit a tool:
 
 1. Fork this repository.
 2. Create a new branch: `git checkout -b new-tool-name`.
