@@ -33,6 +33,7 @@ This repository serves as a high-quality collection of AI resources. For the com
 * **[Perplexity AI](https://www.perplexity.ai)** - An AI-powered answer engine that provides accurate, cited answers to complex questions.
 * **[MangaTranslate](https://www.mangatranslate.com/ai-manga-translator/)** - AI manga translation with text recognition, batch translation and page editing.
 
+* **[Seb AI](https://sebaioffical.lovable.app)** - Free AI chat assistant, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API with tools and reasoning supported, all models trained by Seb AI Inc.
 ### Productivity
 * **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** - Health reference directory with an MCP server and agent skills for accessing clinical calculators.
 * **[Novastart](https://novastart.com/)** - Infinite canvas workspace combining desktop apps, team collaboration and AI agents.
