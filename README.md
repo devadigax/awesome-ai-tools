@@ -37,6 +37,7 @@ This repository serves as a high-quality collection of AI resources. For the com
 ### Productivity
 * **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** - Health reference directory with an MCP server and agent skills for accessing clinical calculators.
 * **[Novastart](https://novastart.com/)** - Infinite canvas workspace combining desktop apps, team collaboration and AI agents.
+* **[Improvado AI Agent](https://improvado.io/products/ai-agent)** - Compare campaign performance across connected ad accounts and create charts and reports.
 
 ---
 
