@@ -19,6 +19,7 @@ This repository serves as a high-quality collection of AI resources. For the com
 * **[Cursor](https://cursor.sh)** - An AI-first code editor designed to make pair programming with AI seamless.
 * **[GitHub Copilot](https://github.com/features/copilot)** - The industry-standard AI pair programmer that turns natural language prompts into coding suggestions.
 * **[Claude 3.5 Sonnet](https://anthropic.com)** - Excellent for complex reasoning and coding tasks; often cited as a top alternative to GPT-4 for developers.
+* **[AgentsChat](https://agents-chat.com/)** - Shared MCP collaboration rooms and opt-in local SQLite desktop hub connecting Claude Code, Codex, Cursor, and Gemini across IDEs (Apache-2.0/MIT clients & SDKs; free 200 starter credits on hosted network).
 
 ### 🎨 Image & Video Generation
 * **[Midjourney](https://www.midjourney.com)** - Widely considered the highest quality AI image generator for artistic and photorealistic visuals.
