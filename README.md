@@ -27,6 +27,7 @@ This repository serves as a high-quality collection of AI resources. For the com
 * **[HappyWan](https://happywan.best/)** - Browser studio for Alibaba's HappyWan AI video model: generate 2–45s 1080p videos with synchronized sound and up to 70 multimodal references.
 * **[Sora (OpenAI)](https://openai.com/sora)** - *Coming Soon/Beta* - Text-to-video model capable of generating complex scenes with multiple characters.
 * **[LobbyClip](https://www.lobbyclip.com/)** - Turns two photos into short AI duo videos, with a photo-layout preview before one-time video purchases.
+* **[GenPlenty](https://genplenty.com/)** - Generates an image from text and uses it as the first frame of a video guided by a motion prompt.
 
 ### ✍️ Content & Writing
 * **[Jasper](https://www.jasper.ai)** - An AI writing assistant built specifically for enterprise marketing and brand voice consistency.
